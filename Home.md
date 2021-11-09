@@ -12,12 +12,80 @@ In this table, we group (39) had completed our stakeholder register for proposed
 |Yu zhiying|CEO|sponsor|H|H|Positive revenue growth through management|
 # Peasona
 * PERSONA 1
-![PERSONA 1](https://ufile.io/dvu0edlf)
+## **PERSONA 1**
+Name：Dilarba
+
+![1.jpg](https://i.loli.net/2021/11/09/y2duWL7135SeiCQ.jpg)
+---
+Age：29  
+Gender：Female  
+Occupation：Actress  
+Location：Urumqi，Xingjiang  
+Job title: Best actress  
+Highest level of education: Undergraduate college  
+Annual income: Eight million
+---
+Motivations: She believes that a good actor** should have good works and be dedicated enough. She also admits that she hopes to bring more good works to everyone in the future.  
+Frustrations：Mental stress，Transformation pressure，Face competition all the time  
+Challenges and obstacle：In the actor industry, you often encounter such a phenomenon: when you play a role that is generally recognized, you will be stereotyped and classified as this kind of role.
+---
+Sources of information：  
+Book：Leidi  
+Blogs：DD’S Blogs  
+Conferences: Jiaxing  
+Experts: Dirieba dirimulatti  
+Magazines:Harper’s Bazaar  
+Webistes:[http://www.Dirieba.com](http://www.Dirieba.com)
+-
 * PERSONA 2
-![PERSONA 2](https://ufile.io/z3te7t7t)
+## **PERSONA 2**
+Name：Dlrb
+
+![3.png](https://i.loli.net/2021/11/09/szPicayRbM2ArCB.png)
+--
+Age：20  
+Occupation：Keep a low profile and be modest  
+Status：Founder  
+Location： Shanghai  
+Job title: CEO  
+Highest level of education: Undergraduate college  
+Annual income: nine million yuan
+--
+Motivations: 
+Incentive: Train good dancers for the country  
+Achievement：National first-class dancer  
+Power：management company
+--
+Goals:Open the largest dance training institution in China
+--
+Frustrations: Four years ago, the dance company went bankrupt due to poor management
+--
 * PERSONA 3
-![PERSONA 3](https://ufile.io/d10o9jfk)
+**PERSONA 3**
+Name:Ariana grande
+
+![3484d4abd9f0f6b9ea62ad7f7c1168a0_t012fc9677122d1656c.jpg](https://i.loli.net/2021/11/09/ek5mTlyRXYMAW6Q.jpg)
+-----
+ Age：28
+Gender：Female  
+Occupation：Singer
+Location：American
+Job title: Best singer
+Highest level of education: Undergraduate college  
+Annual income: Eight million
+----
+Motivations: She believes that a good singer should have good works and be dedicated enough. She also admits that she hopes to bring more good works to everyone in the future.  
+Frustrations：Mental stress，Transformation pressure，Face competition all the time  
+Challenges and obstacle：In the singer industry, you often encounter such a phenomenon: when you create a song that is generally recognized, you have to focus.
+Sources of information
+Book：Leidi  
+Blogs：DD’S Blogs  
+Conferences: Jiaxing  
+Experts: Dirieba dirimulatti  
+Magazines:Harper’s Bazaar  
+Webistes:[http://www.Dirieba.com](http://www.Dirieba.com)
 # Resource List
-![Resource List](https://ufile.io/xwogewdz)
+![屏幕截图 2021-09-28 145859.png](https://i.loli.net/2021/11/09/IqN4R2LDlkgO8o9.png)
 # Meeting Reports
-[Meeting Reports](https://ufile.io/yqivr2mo)
+
+![6.png](https://i.loli.net/2021/11/09/EQiHRvqO5s1kfGc.png)

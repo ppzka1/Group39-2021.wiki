@@ -89,3 +89,5 @@ Webistes:[http://www.Dirieba.com](http://www.Dirieba.com)
 # Meeting Reports
 
 ![6.png](https://i.loli.net/2021/11/09/EQiHRvqO5s1kfGc.png)
+# [Gantt chart](https://github.com/ppzka1/Group39-2021/blob/bb00786afc715f602a1102c3519f68d06e2e82fd/group39.xlsx)
+![5.png](https://i.loli.net/2021/11/09/vj92tUYTEu16RkX.png)

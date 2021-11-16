@@ -8,8 +8,8 @@ In this table, we group (39) had completed our stakeholder register for proposed
 |**Stakeholder name**|**Title**|**Role**|**Power(H/L)**|**Interest(H/L)**|**Requirements**|**Communication**|
 |--|--|--|--|--|--|--|
 |Chen chen|Marketing Director|sponsor|H|H|Enter the international market with good eloquence|Weekly via email|
-|He ping|Operations director|Developer|H|H|Be responsible for the overall planning, operation and promotion management of the website, and lead the team to implement the operation plan|
-|Yu zhiying|CEO|sponsor|H|H|Positive revenue growth through management|
+|He ping|Operations director|Developer|H|H|Be responsible for the overall planning, operation and promotion management of the website, and lead the team to implement the operation plan|Weekly via email|
+|Yu zhiying|CEO|sponsor|H|H|Positive revenue growth through management|Weekly via email|
 # Peasona
 * PERSONA 1
 ## **PERSONA 1**

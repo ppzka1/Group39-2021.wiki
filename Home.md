@@ -84,9 +84,9 @@ Conferences: Jiaxing
 Experts: Dirieba dirimulatti  
 Magazines:Harper’s Bazaar  
 Webistes:[http://www.Dirieba.com](http://www.Dirieba.com)
-# Resource List
+# [Resource List](https://github.com/ppzka1/Group39-2021/blob/04970fc538479e8bf70034ba41e7d999fbaa8e26/resource_needs.docx)
 ![屏幕截图 2021-09-28 145859.png](https://i.loli.net/2021/11/09/IqN4R2LDlkgO8o9.png)
-#[Meeting reports](https://github.com/ppzka1/Group39-2021/blob/04970fc538479e8bf70034ba41e7d999fbaa8e26/Group%20Meeting%20Report%20template.docx)
+# [Meeting reports](https://github.com/ppzka1/Group39-2021/blob/04970fc538479e8bf70034ba41e7d999fbaa8e26/Group%20Meeting%20Report%20template.docx)
 
 ![6.png](https://i.loli.net/2021/11/09/EQiHRvqO5s1kfGc.png)
 # [Gantt chart](https://github.com/ppzka1/Group39-2021/blob/bb00786afc715f602a1102c3519f68d06e2e82fd/group39.xlsx)

@@ -3,6 +3,7 @@ Welcome to the Group39-2021 wiki!
 * He Ping
 * Yu Zhiying
 * Chen Chen
+* Chen Hao
 # Stakeholder register
 In this table, we group (39) had completed our stakeholder register for proposed e-commerce website.
 |**Stakeholder name**|**Title**|**Role**|**Power(H/L)**|**Interest(H/L)**|**Requirements**|**Communication**|
